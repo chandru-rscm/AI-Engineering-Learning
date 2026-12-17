@@ -5,6 +5,7 @@ requires-python = ">=3.14"
 [manifest]
 members = [
     "day6",
+    "day7",
     "week2",
 ]
 
@@ -43,6 +44,23 @@ wheels = [
 name = "day6"
 version = "0.1.0"
 source = { editable = "day6" }
+dependencies = [
+    { name = "groq" },
+    { name = "pydantic" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "groq", specifier = ">=1.7.0" },
+    { name = "pydantic", specifier = ">=2.14.4" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
+]
+
+[[package]]
+name = "day7"
+version = "0.1.0"
+source = { editable = "day7" }
 dependencies = [
     { name = "groq" },
     { name = "pydantic" },
